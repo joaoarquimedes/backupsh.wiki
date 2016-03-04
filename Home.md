@@ -23,7 +23,7 @@ Adicionar a rotina de backup no CRON (**/etc/crontab**)
 00 23   * * *   root   bash /opt/backupsh/backupsh.sh
 ```
 
-Adicionar a rotina de rotação dos log's no sistema operacional (/etc/logrotate.d/backupsh).
+Adicionar a rotina de rotação dos log's no sistema operacional (**/etc/logrotate.d/backupsh**).
 ```
 /var/log/backupsh*.log {
    rotate 5
